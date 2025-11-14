@@ -1,0 +1,9 @@
+# Gradle build output
+/build/
+
+# Gradle wrapper files (if generated)
+.gradle/
+
+# IDE files
+/.idea/
+*.iml
